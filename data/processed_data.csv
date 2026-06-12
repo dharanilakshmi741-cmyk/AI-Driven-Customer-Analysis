@@ -1,0 +1,101 @@
+CustomerID,Gender,City,Age,Annual_Income,Spending_Score,Preferred_Product,Product_Category,Purchase_Frequency,Customer_Segment,Last_Purchase_Days,Total_Purchases,Customer_Value,Membership_Type
+1,Male,Mumbai,19,150000,39,Groceries,Budget,4,Budget,122,25,44822,Silver
+2,Female,Delhi,21,200000,81,Premium Membership,Electronics,11,Premium,9,94,132527,Gold
+3,Male,Bangalore,20,160000,6,Shoes,Budget,3,Budget,99,25,11652,Silver
+4,Female,Chennai,23,220000,77,Premium Membership,Electronics,15,Premium,8,115,385096,Platinum
+5,Male,Hyderabad,31,300000,40,Discount Coupons,Budget,4,Budget,129,26,10877,Silver
+6,Female,Pune,22,250000,76,Luxury Watch,Electronics,19,Premium,8,115,231489,Platinum
+7,Male,Mumbai,35,850000,40,Discount Coupons,Budget,4,Budget,53,14,27602,Silver
+8,Female,Delhi,40,860000,20,Groceries,Budget,4,Budget,92,12,20680,Silver
+9,Male,Bangalore,45,870000,82,Apple Watch,Electronics,11,Premium,16,130,442056,Platinum
+10,Female,Chennai,50,880000,90,MacBook,Electronics,18,Premium,8,80,457827,Platinum
+11,Male,Hyderabad,18,180000,15,Groceries,Budget,4,Budget,47,19,34513,Silver
+12,Female,Pune,19,210000,75,Premium Membership,Electronics,10,Premium,18,143,175548,Gold
+13,Male,Mumbai,20,220000,10,Groceries,Budget,5,Budget,98,25,43643,Silver
+14,Female,Delhi,21,230000,80,MacBook,Electronics,20,Premium,18,60,118528,Gold
+15,Male,Bangalore,22,240000,35,Backpack,Budget,3,Budget,146,21,46856,Silver
+16,Female,Chennai,23,250000,70,Headphones,Lifestyle,6,Active,16,58,99253,Silver
+17,Male,Hyderabad,24,260000,25,Groceries,Budget,3,Budget,46,13,29216,Silver
+18,Female,Pune,25,270000,85,iPhone,Electronics,15,Premium,16,140,482201,Platinum
+19,Male,Mumbai,26,280000,30,Discount Coupons,Budget,4,Budget,109,23,44517,Silver
+20,Female,Delhi,27,290000,60,Running Shoes,Lifestyle,7,Active,29,23,100023,Gold
+21,Male,Bangalore,28,300000,45,Backpack,Budget,5,Budget,170,25,17427,Silver
+22,Female,Chennai,29,310000,65,Smart Watch,Lifestyle,10,Active,50,27,135407,Silver
+23,Male,Hyderabad,30,320000,20,T-Shirts,Budget,3,Budget,120,30,37765,Silver
+24,Female,Pune,31,330000,78,Luxury Watch,Electronics,20,Premium,9,57,226631,Gold
+25,Male,Mumbai,32,340000,40,Discount Coupons,Budget,5,Budget,97,20,15645,Silver
+26,Female,Delhi,33,350000,90,Premium Membership,Electronics,13,Premium,18,98,299202,Platinum
+27,Male,Bangalore,34,360000,50,Groceries,Budget,4,Budget,54,9,13849,Silver
+28,Female,Chennai,35,370000,55,Smart Watch,Lifestyle,5,Active,38,34,103195,Silver
+29,Male,Hyderabad,36,380000,25,T-Shirts,Budget,5,Budget,39,9,16308,Silver
+30,Female,Pune,37,390000,75,Luxury Watch,Electronics,17,Premium,25,144,456127,Gold
+31,Male,Mumbai,38,400000,35,T-Shirts,Budget,5,Budget,40,27,18792,Silver
+32,Female,Delhi,39,410000,80,Premium Membership,Electronics,19,Premium,6,128,255464,Platinum
+33,Male,Bangalore,40,420000,20,Shoes,Budget,3,Budget,44,10,25670,Silver
+34,Female,Chennai,41,430000,60,Laptop,Lifestyle,6,Active,55,25,138856,Silver
+35,Male,Hyderabad,42,440000,85,iPhone,Electronics,16,Premium,17,108,235731,Platinum
+36,Female,Pune,43,450000,30,Shoes,Budget,5,Budget,178,10,11839,Silver
+37,Male,Mumbai,44,460000,70,Laptop,Lifestyle,10,Active,31,58,143614,Gold
+38,Female,Delhi,45,470000,40,Discount Coupons,Budget,1,Budget,65,23,16833,Silver
+39,Male,Bangalore,46,480000,65,Headphones,Lifestyle,5,Active,53,22,121189,Silver
+40,Female,Chennai,47,490000,25,Backpack,Budget,3,Budget,109,22,34254,Silver
+41,Male,Hyderabad,48,500000,90,iPhone,Electronics,20,Premium,10,92,150930,Platinum
+42,Female,Pune,49,510000,55,Running Shoes,Lifestyle,12,Active,43,38,79023,Gold
+43,Male,Mumbai,50,520000,35,Shoes,Budget,3,Budget,62,5,47008,Silver
+44,Female,Delhi,28,530000,75,Luxury Watch,Electronics,14,Premium,13,136,281031,Platinum
+45,Male,Bangalore,29,540000,20,T-Shirts,Budget,2,Budget,142,14,32725,Silver
+46,Female,Chennai,30,550000,80,Apple Watch,Electronics,13,Premium,2,69,447796,Gold
+47,Male,Hyderabad,31,560000,45,Discount Coupons,Budget,1,Budget,84,30,11434,Silver
+48,Female,Pune,32,570000,60,Smart Watch,Lifestyle,9,Active,16,60,58813,Gold
+49,Male,Mumbai,33,580000,25,T-Shirts,Budget,1,Budget,109,8,33087,Silver
+50,Female,Delhi,34,590000,85,iPhone,Electronics,11,Premium,10,143,191243,Platinum
+51,Male,Bangalore,35,600000,40,Groceries,Budget,2,Budget,172,3,42630,Silver
+52,Female,Chennai,36,610000,70,Running Shoes,Lifestyle,8,Active,35,59,135015,Gold
+53,Male,Hyderabad,37,620000,30,Backpack,Budget,2,Budget,59,29,29001,Silver
+54,Female,Pune,38,630000,90,Luxury Watch,Electronics,17,Premium,29,65,164584,Gold
+55,Male,Mumbai,39,640000,50,Discount Coupons,Budget,3,Budget,77,15,49814,Silver
+56,Female,Delhi,40,650000,20,T-Shirts,Budget,4,Budget,99,24,30205,Silver
+57,Male,Bangalore,41,660000,75,Premium Membership,Electronics,15,Premium,18,91,296340,Gold
+58,Female,Chennai,42,670000,35,Groceries,Budget,3,Budget,106,13,14118,Silver
+59,Male,Hyderabad,43,680000,80,iPhone,Electronics,11,Premium,17,109,123165,Gold
+60,Female,Pune,44,690000,25,Discount Coupons,Budget,3,Budget,140,2,49072,Silver
+61,Male,Mumbai,45,700000,65,Headphones,Lifestyle,8,Active,16,24,136158,Silver
+62,Female,Delhi,46,710000,45,T-Shirts,Budget,4,Budget,34,19,12779,Silver
+63,Male,Bangalore,47,720000,85,iPhone,Electronics,17,Premium,15,101,275274,Gold
+64,Female,Chennai,48,730000,30,Shoes,Budget,1,Budget,148,30,18051,Silver
+65,Male,Hyderabad,49,740000,60,Headphones,Lifestyle,7,Active,28,56,75614,Silver
+66,Female,Pune,50,750000,20,Discount Coupons,Budget,1,Budget,158,20,32053,Silver
+67,Male,Mumbai,21,760000,70,Running Shoes,Lifestyle,7,Active,40,43,131149,Gold
+68,Female,Delhi,22,770000,40,Shoes,Budget,3,Budget,174,3,26227,Silver
+69,Male,Bangalore,23,780000,90,Luxury Watch,Electronics,17,Premium,21,98,239941,Platinum
+70,Female,Chennai,24,790000,55,Fitness Band,Lifestyle,11,Active,50,33,138683,Gold
+71,Male,Hyderabad,25,800000,35,Backpack,Budget,5,Budget,121,22,23986,Silver
+72,Female,Pune,26,810000,75,iPhone,Electronics,12,Premium,10,75,336756,Platinum
+73,Male,Mumbai,27,820000,25,Discount Coupons,Budget,3,Budget,115,24,14691,Silver
+74,Female,Delhi,28,830000,85,Apple Watch,Electronics,17,Premium,16,99,396785,Gold
+75,Male,Bangalore,29,840000,45,T-Shirts,Budget,2,Budget,165,6,36966,Silver
+76,Female,Chennai,30,850000,65,Smart Watch,Lifestyle,8,Active,29,43,79545,Silver
+77,Male,Hyderabad,31,860000,20,Discount Coupons,Budget,2,Budget,50,26,25737,Silver
+78,Female,Pune,32,870000,80,MacBook,Electronics,10,Premium,10,66,471724,Platinum
+79,Male,Mumbai,33,880000,50,Groceries,Budget,1,Budget,82,15,18783,Silver
+80,Female,Delhi,34,890000,30,Backpack,Budget,3,Budget,74,30,17086,Silver
+81,Male,Bangalore,35,900000,90,MacBook,Electronics,13,Premium,10,59,373331,Gold
+82,Female,Chennai,36,910000,40,T-Shirts,Budget,4,Budget,139,18,47119,Silver
+83,Male,Hyderabad,37,920000,70,Headphones,Lifestyle,6,Active,47,23,62864,Gold
+84,Female,Pune,38,930000,25,Shoes,Budget,2,Budget,128,14,40963,Silver
+85,Male,Mumbai,39,940000,85,Apple Watch,Electronics,19,Premium,30,124,451027,Platinum
+86,Female,Delhi,40,950000,60,Headphones,Lifestyle,11,Active,17,35,118802,Gold
+87,Male,Bangalore,41,960000,35,Discount Coupons,Budget,1,Budget,150,26,42383,Silver
+88,Female,Chennai,42,970000,75,Premium Membership,Electronics,13,Premium,30,118,342982,Platinum
+89,Male,Hyderabad,43,980000,20,Shoes,Budget,5,Budget,116,8,39000,Silver
+90,Female,Pune,44,990000,80,Premium Membership,Electronics,18,Premium,2,145,354530,Gold
+91,Male,Mumbai,45,1000000,55,Headphones,Lifestyle,11,Active,36,56,143751,Silver
+92,Female,Delhi,46,1010000,30,Groceries,Budget,1,Budget,120,30,16169,Silver
+93,Male,Bangalore,47,1020000,90,iPhone,Electronics,17,Premium,20,86,214220,Platinum
+94,Female,Chennai,48,1030000,45,T-Shirts,Budget,1,Budget,37,15,40225,Silver
+95,Male,Hyderabad,49,1040000,70,Smart Watch,Lifestyle,5,Active,11,52,131724,Silver
+96,Female,Pune,50,1050000,25,Groceries,Budget,1,Budget,178,6,11631,Silver
+97,Male,Mumbai,23,1060000,85,MacBook,Electronics,15,Premium,17,95,229515,Platinum
+98,Female,Delhi,24,1070000,40,Groceries,Budget,5,Budget,107,7,21275,Silver
+99,Male,Bangalore,25,1080000,75,Luxury Watch,Electronics,19,Premium,3,116,410932,Platinum
+100,Female,Chennai,26,1090000,20,Backpack,Budget,1,Budget,101,1,27804,Silver
